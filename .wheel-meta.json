@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1094,
+  "structure": "umbrella",
+  "slug": "sydneytrees-152",
+  "project": "tree-services-sydney-beginner-guide-899be29a3b9047755108ddbfa1c",
+  "parent_t1_ref": "sydneytrees-011",
+  "node_role": "buffer",
+  "money_target": "sydneytrees.net.au",
+  "primary_kw": "tree services sydney beginner guide",
+  "intended_url": "https://sitesau.github.io/sydneytrees-152/",
+  "tier": "T2",
+  "writeback_nonce": "55d0d2a2c97b2126",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/tree-services-sydney-011/",
+      "anchor": "this tree services sydney resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
